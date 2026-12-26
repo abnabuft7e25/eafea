@@ -219,7 +219,7 @@ public final class BlackHoleManager {
                 double dy = skyY - y;
                 double dz = skyZ - z;
                 double len = Math.sqrt(dx * dx + dy * dy + dz * dz);
-                level.sendParticles(ParticleTypes.REVERSE_PORTAL, true, x, y, z, 0,
+                level.sendParticles(ParticleTypes.REVERSE_PORTAL, true, true, x, y, z, 0,
                         dx / len, dy / len, dz / len, 0.6);
             }
         }
