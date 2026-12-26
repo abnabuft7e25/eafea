@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "ENE",
+    " E "
+  ],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "blackhole:black_hole_remote",
+    "count": 1
+  }
+}

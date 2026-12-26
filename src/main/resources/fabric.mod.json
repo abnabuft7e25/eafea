@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "blackhole",
+  "version": "2.0.0",
+  "name": "Black Hole Remote",
+  "description": "Right-click a remote to open a black hole that erases 50 chunks.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.blackhole.BlackHoleMod"],
+    "client": ["com.example.blackhole.BlackHoleClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
